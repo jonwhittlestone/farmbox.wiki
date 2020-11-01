@@ -6,4 +6,6 @@ The product selection spreadsheet contains the names of products and prices as t
 
 An example of a product selection form can be downloaded here.
 
+## Product Ingestion
+
 The product selection spreadsheet is saved in the app attached Dropbox in the folder `/new-products`
