@@ -25,3 +25,9 @@ The product selection spreadsheet is saved in the app attached Dropbox in the fo
 **What columns are ingested?**
 
 Only the first column (Name) and the last (Price) are ingested
+
+**Mini Screencast**
+
+Simply click the *Fetch Products* button as shown below
+
+![product_selection](http://www.howapped.com/assets/files/product_selection.gif)
